@@ -1,0 +1,12 @@
+# 검색 키워드/매핑 설정
+country: "KR"
+google_patents_query: "grouting (E02D OR E21D)"
+ipc_to_method:
+  E21D: BOX_JACK
+  E02D: JET_GROUT
+keywords_to_method:
+  "guide H-beam": BOX_JACK
+  "jet grouting": JET_GROUT
+  "permeation": PERM_GROUT
+  "compaction": COMP_GROUT
+  "wellpoint": WELLPOINT

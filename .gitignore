@@ -1,0 +1,13 @@
+git init
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+out/
+.cache/
+*.log
+.env
+*.pem
+*.key
+
